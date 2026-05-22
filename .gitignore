@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.env
+.venv/
+exports/
+.DS_Store

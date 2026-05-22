@@ -1,0 +1,8 @@
+{
+  "output_dir": {
+    "description": "执行 /conv convout 无参数时导出 JSON 的目录。为空则使用插件目录下 exports/。",
+    "type": "string",
+    "hint": "例如：/home/yah/AstrBot/data/conv_exports",
+    "default": ""
+  }
+}

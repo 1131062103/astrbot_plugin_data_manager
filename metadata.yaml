@@ -1,0 +1,18 @@
+name: data_manager
+display_name: 数据管理插件
+version: 1.0.0
+desc: 合并 Persona Manager 与 Conv Manager，支持人格提示词管理、会话轮次查看/导出/截断，并提供人格 LLM 工具。
+short_desc: AstrBot 人格与会话管理
+author: johnny0yah
+repo: ""
+license: MIT
+support_platforms:
+  - aiocqhttp
+  - telegram
+  - discord
+  - slack
+  - kook
+  - lark
+  - wecom
+  - dingtalk
+  - satori
